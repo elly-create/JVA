@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@layer utilities {
+    /* 範例：自定義一個特殊的陰影或背景 */
+    .main-color {
+        color: #f03;
+    }
+
+    .container {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .pages-setting {
+        margin-top: 4rem;
+        min-height: 80vh;
+    }
+}
