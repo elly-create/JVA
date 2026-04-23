@@ -17,7 +17,7 @@
 
                 <div class="flex flex-col">
                     <h1 class="text-2xl font-bold mb-3">
-                        <span class="main-color">チームワークと運動能力で</span><br />世界を一つにするスポーツ
+                        <span class="text-">チームワークと運動能力で</span><br />世界を一つにするスポーツ
                     </h1>
                     <p>
                         バレーボールは1895年、マサチューセッツ州ホリヨークにて、バスケットボールよりも身体的負担の少ないスポーツとしてウィリアム・G・モーガンによって考案されました。当初は「ミノネット」と呼ばれていましたが、瞬く間に進化を遂げ、今日私たちが知るスピーディーで刺激的な競技となりました。<br />
@@ -26,7 +26,23 @@
                 </div>
             </div>
         </div>
-
-        <NuxtPage />
     </div>
 </template>
+
+<script lang="ts">
+if (import.meta.client) {
+    const time = new Data();
+}
+
+// function dd() {
+//     if (import.meta.client) return "dd";
+// }
+</script>
+<!-- <template>
+    {{ time }}
+</template> -->
+
+<!-- CSS SSR 伺服器 => 組裝 API回來的資料跟HTML組合再一起，在傳給前台 12:00:00 前台 => 接收到伺服器的HTML以後 執行JS 12:00:01
+水合作用 -->
+
+<!-- js運用 -->

@@ -2,7 +2,7 @@
     <div>
         <nav class="fixed top-0 left-0 w-full z-50 bg-white shadow-md">
             <div class="container mx-auto px-4 h-16 flex items-center justify-between">
-                <div class="flex-shrink-0">
+                <div class="shrink-0">
                     <img src="/emblem_logotype-b.svg" alt="Logo" class="h-10 w-auto object-contain" />
                 </div>
 

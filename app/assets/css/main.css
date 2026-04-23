@@ -1,9 +1,15 @@
 @import "tailwindcss";
 
+@theme {
+    --color-primary: #2692ff;
+    /* --color-primary: #2692ff; */
+}
+
 @layer utilities {
     /* 範例：自定義一個特殊的陰影或背景 */
     .main-color {
-        color: #f03;
+        /* color: #f03; */
+        @apply text-red-600;
     }
 
     .container {
@@ -14,5 +20,6 @@
     .pages-setting {
         margin-top: 4rem;
         min-height: 80vh;
+        @apply;
     }
 }
